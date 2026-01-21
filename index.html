@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIWI Analytics Dashboard Summary</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-primary text-white text-center py-4">
+        <h1>RIWI Analytics Executive Summary</h1>
+        <p>Key Insights from Sales Data Analysis</p>
+    </header>
+
+    <main class="container my-5">
+        <section id="kpis">
+            <h2>Key Performance Indicators (KPIs)</h2>
+            <div class="d-flex justify-content-around kpi-container">
+                <div class="kpi-card flex-fill">
+                    <h3>Total Sales</h3>
+                    <p>$1,000,000</p>
+                </div>
+                <div class="kpi-card flex-fill">
+                    <h3>YoY Growth</h3>
+                    <p>15%</p>
+                </div>
+                <div class="kpi-card flex-fill">
+                    <h3>Avg Ticket</h3>
+                    <p>$150</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="top-products" class="my-5">
+            <h2>Top 5 Products by Sales Amount</h2>
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Product Name</th>
+                        <th>Sales Amount</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Mantequilla</td>
+                        <td>$200,000</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Queso</td>
+                        <td>$180,000</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Gaseosa</td>
+                        <td>$150,000</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Yogurt</td>
+                        <td>$120,000</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Chocolate</td>
+                        <td>$100,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="insights" class="my-5">
+            <h2>Actionable Insights</h2>
+            <ul class="insights-list">
+                <li>Insight 1: Sales in the North region have increased by 20% compared to the previous year, driven by Product A. Recommendation: Allocate more marketing budget to the North region to capitalize on this growth.</li>
+                <li>Insight 2: Customers in the premium segment contribute 40% of total sales but represent only 10% of the customer base. Recommendation: Develop targeted loyalty programs for premium customers to enhance retention.</li>
+                <li>Insight 3: Product C shows declining sales trends over the last six months. Recommendation: Conduct a product review and consider promotions or discontinuation if necessary.</li>
+            </ul>
+        </section>
+
+        <section id="dashboard-screenshot" class="my-5 text-center">
+            <h2>Dashboard Screenshot</h2>
+            <img src="img/1.png" alt="Power BI Dashboard Screenshot" class="dashboard-image">
+            <div class="dashboard-description mt-4">
+                <h4>What Does This Dashboard Represent?</h4>
+                <p>This dashboard provides a comprehensive visualization of key sales metrics and business performance indicators. It includes:</p>
+                <ul class="text-start mx-auto" style="max-width: 600px;">
+                    <li><strong>Sales Analysis by Region:</strong> Comparison of sales performance across different geographic areas.</li>
+                    <li><strong>Customer Segmentation:</strong> Distribution of customers by category (premium, standard, basic) and their contribution to sales.</li>
+                    <li><strong>Product Trends:</strong> Evolution of sales for each product over time.</li>
+                    <li><strong>Performance Metrics:</strong> Key indicators such as total revenue, year-over-year growth, and average ticket value.</li>
+                    <li><strong>Forecasts:</strong> Future projections based on historical data to facilitate decision-making.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2026 RIWI Analytics. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
